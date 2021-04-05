@@ -1,2 +1,5 @@
 /generate_wiki.py
 /dtaxo_v0.6.csv
+/populate_attr.py
+/populate_L1_md.py
+/populate_L1_skeleton.py

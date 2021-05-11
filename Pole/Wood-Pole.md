@@ -24,7 +24,8 @@ Attributes/Height/./.<br>
 <summary>Conditions</summary>
 <br>
 
-+ Ground Line Decay
++ Ground Line Decay <br>
+Ground line decay is the decay of outer material generally in the vicinity of the ground-line.  This is caused by fungal growth in untreated wood or wood whose preservative treatment protection has weakened due to leaching.
 + a
 + Condition
 + Here

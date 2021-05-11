@@ -23,7 +23,16 @@ Attributes/Height/./.<br>
 <details>
 <summary>Conditions</summary>
 <br>
+<details>
+<summary>Conditions</summary>
+<br>
 
++ Ground Line Decay
++ a
++ Condition
++ Here
+
+</details>
 + Ground Line Decay
 + a
 + Condition

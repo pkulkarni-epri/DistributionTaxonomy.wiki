@@ -24,7 +24,7 @@ Attributes/Height/./.<br>
 <summary>Conditions</summary>
 <br>
 
-+ Add
++ Ground Line Decay
 + a
 + Condition
 + Here

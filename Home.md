@@ -1,4 +1,4 @@
-## Welcome to the DistributionTaxonomy wiki!
+## Welcome to the Distribution Taxonomy wiki!
 
 Following asset categories are included in the WiKi:
 

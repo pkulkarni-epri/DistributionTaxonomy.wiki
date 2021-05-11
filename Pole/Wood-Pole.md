@@ -27,13 +27,6 @@ Attributes/Height/./.<br>
 + a
 + Condition
 + Here
-
-</details>
-+ Ground Line Decay
-+ a
-+ Condition
-+ Here
-
 </details>
 
 <details>

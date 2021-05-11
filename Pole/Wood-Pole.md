@@ -40,19 +40,6 @@ Attributes/Height/./.<br>
 + Here
 </details>
 
-<details>
-<summary>Manufacturer</summary>
-<br>
-This is how you dropdown.
-</details>
-
-
-
-<details>
-<summary>Materials</summary>
-<br>
-This is how you dropdown
-</details>
 
 
 <details>

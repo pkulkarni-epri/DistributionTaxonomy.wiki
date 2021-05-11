@@ -23,10 +23,12 @@ Attributes/Height/./.<br>
 <details>
 <summary>Conditions</summary>
 <br>
+
 + Ground Line Decay
 + a
 + Condition
 + Here
+
 </details>
 
 <details>

@@ -1,18 +1,18 @@
 Wood Poles are ...
 
 
-
+<details>
+<summary>Rot or Decay</summary>
 ### Rot or Decay<br>
 Ground line decay is the decay of outer material generally in the vicinity of the ground-line.  This is caused by fungal growth in untreated wood or wood whose preservative treatment protection has weakened due to **leaching**  Top Rot is internal or external decay of the top of a wood pole.  Typically, starts at the top surface and progresses down the pole.
+<br>
+</details>
 ### Insect Damage or Activity<br>
 There are several insects that can damage a wood poles.  These include beetles, termites, carpenter ants, and marine borer.  Inspectors can identify emergence or boring holes within the wood.
 ### Lightning or Burn Damage 
 Severe burn damage resulting in surface blackening of component due to overheating.  Generally caused by a lightning strike, environmental effects or an electrical ground fault due to a poor connection or contamination.  May result in a weakening of the component and possible failure.  
 
-<details>
-<summary>Conditions</summary>
-<br>
-</details>
+
 
 <details>
 <summary>Types</summary>

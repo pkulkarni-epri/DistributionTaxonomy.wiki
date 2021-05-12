@@ -33,8 +33,8 @@ Pole is out-of-plumb, either in-line direction or transverse to the line.
 </details>
 
 <details>
-<summary>Mechanical Damage</summary>
-Wood poles can split, crack, break, or pests can create large cavities or holes.  This damage can negatively impact the mechanical integrity of the pole.
+<summary>Backfill Needed</summary>
+Need description.
 <br>
 </details>
 

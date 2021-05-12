@@ -39,6 +39,19 @@ Need description.
 </details>
 
 <details>
+<summary>Previously Reinforced</summary>
+Need description.
+<br>
+</details>
+
+<details>
+<summary>Pole in Pavement</summary>
+Identifying poles set in pavement.
+<br>
+</details>
+
+
+<details>
 <summary>Labeling Guidance</summary>
 <br>
 

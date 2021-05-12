@@ -21,12 +21,9 @@ Severe burn damage resulting in surface blackening of component due to overheati
 
 
 <details>
-<summary>Types</summary>
+<summary>Mechanical Damage</summary>
+Wood poles can split, crack, break, or pests can create large cavities or holes.  This damage can negatively impact the mechanical integrity of the pole.
 <br>
-+ Add
-+ a
-+ Type
-+ Here
 </details>
 
 

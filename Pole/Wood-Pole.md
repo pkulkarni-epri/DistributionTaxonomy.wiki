@@ -1,5 +1,5 @@
-Wood Poles are ...
-
+##Common Wood Pole Conditions
+#Terms, Definitions, Image Examples, and Labeling Guidance
 
 <details>
 <summary>Rot or Decay</summary>

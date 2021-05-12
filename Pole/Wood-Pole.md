@@ -1,6 +1,4 @@
 # Terms, Definitions, Image Examples, and Labeling Guidance<br>
-## Object: Wood Pole<br>
-
 ## Attributes: Conditions
 <details>
 <summary>Rot or Decay</summary>

@@ -8,14 +8,16 @@ Ground line decay is the decay of outer material generally in the vicinity of th
 </details>
 
 <details>
-<summary>### Insect Damage or Activity</summary>
+<summary>Insect Damage or Activity</summary>
 There are several insects that can damage a wood poles.  These include beetles, termites, carpenter ants, and marine borer.  Inspectors can identify emergence or boring holes within the wood.
 <br>
 </details>
 
-### Lightning or Burn Damage 
+<details>
+<summary>Lightning or Burn Damage</summary>
 Severe burn damage resulting in surface blackening of component due to overheating.  Generally caused by a lightning strike, environmental effects or an electrical ground fault due to a poor connection or contamination.  May result in a weakening of the component and possible failure.  
-
+<br>
+</details>
 
 
 <details>

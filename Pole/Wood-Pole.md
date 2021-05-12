@@ -26,7 +26,17 @@ Wood poles can split, crack, break, or pests can create large cavities or holes.
 <br>
 </details>
 
+<details>
+<summary>Leaning</summary>
+Pole is out-of-plumb, either in-line direction or transverse to the line.
+<br>
+</details>
 
+<details>
+<summary>Mechanical Damage</summary>
+Wood poles can split, crack, break, or pests can create large cavities or holes.  This damage can negatively impact the mechanical integrity of the pole.
+<br>
+</details>
 
 <details>
 <summary>Labeling Guidance</summary>

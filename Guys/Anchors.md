@@ -15,3 +15,9 @@ Anchor is undermined or pulling.
 Need Text
 <br>
 </details>
+
+<details>
+<summary>Buried</summary>
+Anchor rod/guy wire connection covered.  May result from deposition of material (e.g. soil) by mechanical means, flowing water or possibly wind.
+<br>
+</details>

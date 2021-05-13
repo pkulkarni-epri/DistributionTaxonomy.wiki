@@ -11,13 +11,19 @@ Anchor is undermined or pulling.
 </details>
 
 <details>
-<summary>Defective</summary>
-Need Text
+<summary>Anchor Movement</summary>
+Evidence of guy anchor moving.
 <br>
 </details>
 
 <details>
 <summary>Buried</summary>
 Anchor rod/guy wire connection covered.  May result from deposition of material (e.g. soil) by mechanical means, flowing water or possibly wind.
+<br>
+</details>
+
+<details>
+<summary>Corrosion</summary>
+Rusting or other corrosion on anchor due to damage in galvanized coating.
 <br>
 </details>

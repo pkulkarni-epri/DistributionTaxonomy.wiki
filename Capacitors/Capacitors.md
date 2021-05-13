@@ -1,55 +1,55 @@
-## Sub-categories
-
-Conditions/Uninsulated lead/./.<br>
-Conditions/Swollen Can/./.<br>
-Conditions/Corroded Rack/./.<br>
-Conditions/Leaking/./.<br>
-Conditions/Damaged/Loose/./.<br>
-Type/Fixed Bank Capacitors/./.<br>
-Type/Single Can Capacitors/./.<br>
-Type/Switched Bank Capacitors/./.<br>
-
-
+# Terms, Definitions, Image Examples, and Labeling Guidance<br>
+## Conditions
 <details>
-<summary>Conditions</summary>
+<summary>Uninsulated lead</summary>
+Need text
 <br>
-
-+ Add
-+ a
-+ Condition
-+ Here
-
 </details>
-
 <details>
-<summary>Types</summary>
+<summary>Swollen Can</summary>
+Need text
 <br>
-+ Add
-+ a
-+ Type
-+ Here
 </details>
-
 <details>
-<summary>Manufacturer</summary>
+<summary>Corroded Rack</summary>
+Need text
 <br>
-This is how you dropdown.
 </details>
-
-
-
 <details>
-<summary>Materials</summary>
+<summary>Rusted Tank</summary>
+Need text
 <br>
-This is how you dropdown
+</details>
+<details>
+<summary>Leaking Tank</summary>
+Need text
+<br>
+</details>
+<details>
+<summary>Bushing Damage</summary>
+Need text
+<br>
+</details>
+<details>
+<summary>Blown Fuse</summary>
+Need text
+<br>
 </details>
 
 
+## Type
 <details>
-<summary>Labeling Guidance</summary>
+<summary>Fixed Bank</summary>
+Need text
 <br>
-
-+ 
-+ 
-
+</details>
+<details>
+<summary>Single Can</summary>
+Need text
+<br>
+</details>
+<details>
+<summary>Switched Bank</summary>
+Need text
+<br>
 </details>

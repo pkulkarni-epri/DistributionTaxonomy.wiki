@@ -48,7 +48,7 @@ Need Text
 ## Attributes: Types
 <details>
 <summary>Alley Arm</summary>
-Material Specific Conditions: Rot/Decay, Lightning/Burn Damage
+Need Text
 <br>
 </details>
 <details>

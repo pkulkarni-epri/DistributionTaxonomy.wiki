@@ -1,53 +1,22 @@
-
-Attributes/Condition/day Burner/.<br>
-Attributes/Condition/Lamp Out/.<br>
-Attributes/Condition/Light Shield Damaged/.<br>
-Attributes/Condition/Light Shield Missing/.<br>
-Attributes/Decal or Light Number/./.<br>
-
-
+# Terms, Definitions, Image Examples, and Labeling Guidance<br>
+## Conditions
 <details>
-<summary>Conditions</summary>
+<summary>Day Burner</summary>
+Light is "on" during the day when it's not supposed to be
 <br>
-
-+ Add
-+ a
-+ Condition
-+ Here
-
 </details>
-
 <details>
-<summary>Types</summary>
+<summary>Lamp Out</summary>
+The lamp is not producing light as required.
 <br>
-+ Add
-+ a
-+ Type
-+ Here
 </details>
-
 <details>
-<summary>Manufacturer</summary>
+<summary>Light Shield Damage</summary>
+There is damage to the light shield ranging from rust to mechanical damage.
 <br>
-This is how you dropdown.
 </details>
-
-
-
 <details>
-<summary>Materials</summary>
+<summary>Decal or Light Number not Readable</summary>
+The decal or light number is not readable or the number is missing
 <br>
-This is how you dropdown
 </details>
-
-
-<details>
-<summary>Labeling Guidance</summary>
-<br>
-
-+ 
-+ 
-
-</details>
-
-

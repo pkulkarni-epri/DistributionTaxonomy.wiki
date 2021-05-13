@@ -3,10 +3,6 @@ Attributes/Types/Alley arm/.<br>
 Attributes/Types/Tangent Arm/.<br>
 Attributes/Types/Dead-end Arm/.<br>
 Attributes/Types/Brace Cross Arm/.<br>
-Attributes/Materials/Fiberglass/.<br>
-Attributes/Materials/Steel/.<br>
-Attributes/Materials/Wood/.<br>
-
 
 # Terms, Definitions, Image Examples, and Labeling Guidance<br>
 
@@ -45,6 +41,28 @@ Need Text
 </details>
 <details>
 <summary>Steel</summary>
+Need Text
+<br>
+</details>
+
+## Attributes: Types
+<details>
+<summary>Alley Arm</summary>
+Material Specific Conditions: Rot/Decay, Lightning/Burn Damage
+<br>
+</details>
+<details>
+<summary>Tangent Arm</summary>
+Need Text
+<br>
+</details>
+<details>
+<summary>Dead-end Arm</summary>
+Need Text
+<br>
+</details>
+<details>
+<summary>Brace Cross Arm</summary>
 Need Text
 <br>
 </details>

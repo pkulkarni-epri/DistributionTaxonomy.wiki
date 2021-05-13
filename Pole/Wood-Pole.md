@@ -49,5 +49,11 @@ Identifying poles set in pavement due to their replacement difficulty.
 <br>
 </details>
 
+<details>
+<summary>Pole Tag, ID, Number Issue</summary>
+The pole tag, plate, or ID is missing or unreadable.
+<br>
+</details>
+
 
 

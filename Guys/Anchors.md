@@ -1,5 +1,5 @@
 # Terms, Definitions, Image Examples, and Labeling Guidance<br>
-## Attributes: Conditions
+## Conditions
 <details>
 <summary>Exposed</summary>
 Anchor is undermined or pulling.

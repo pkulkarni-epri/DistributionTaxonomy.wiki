@@ -6,34 +6,45 @@ Attributes/Types/Brace Cross Arm/.<br>
 Attributes/Materials/Fiberglass/.<br>
 Attributes/Materials/Steel/.<br>
 Attributes/Materials/Wood/.<br>
-Attributes/Conditions/Broken/.<br>
-Attributes/Conditions/Leaning/.<br>
-Attributes/Conditions/Twisted/.<br>
-Attributes/Conditions/Hanging/.<br>
+
 
 # Terms, Definitions, Image Examples, and Labeling Guidance<br>
+
 ## Attributes: Conditions
 <details>
 <summary>Mechanical Damage</summary>
 Splits, breaks, twists, bows, or other mechanical damaged due to static loading forces.
 <br>
 </details>
-
 <details>
 <summary>Improper Installation</summary>
 Loose, leaning, or hanging arms due to improper installation. 
 <br>
 </details>
-
 <details>
 <summary>Rot/Decay</summary>
 Need Text
 <br>
 </details>
-
 <details>
 <summary>Lightning/Burn Damage</summary>
 Need Text
 <br>
 </details>
 
+## Attributes: Materials
+<details>
+<summary>Wood</summary>
+Material Specific Conditions: Rot/Decay, Lightning/Burn Damage
+<br>
+</details>
+<details>
+<summary>Fiberglass</summary>
+Need Text
+<br>
+</details>
+<details>
+<summary>Steel</summary>
+Need Text
+<br>
+</details>

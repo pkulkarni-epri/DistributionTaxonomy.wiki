@@ -11,47 +11,29 @@ Attributes/Conditions/Leaning/.<br>
 Attributes/Conditions/Twisted/.<br>
 Attributes/Conditions/Hanging/.<br>
 
-
+# Terms, Definitions, Image Examples, and Labeling Guidance<br>
+## Attributes: Conditions
 <details>
-<summary>Conditions</summary>
+<summary>Mechanical Damage</summary>
+Splits, breaks, twists, bows, or other mechanical damaged due to static loading forces.
 <br>
-
-+ Add
-+ a
-+ Condition
-+ Here
-
 </details>
 
 <details>
-<summary>Types</summary>
+<summary>Improper Installation</summary>
+Loose, leaning, or hanging arms due to improper installation. 
 <br>
-+ Add
-+ a
-+ Type
-+ Here
 </details>
 
 <details>
-<summary>Manufacturer</summary>
+<summary>Rot/Decay</summary>
+Need Text
 <br>
-This is how you dropdown.
 </details>
-
-
 
 <details>
-<summary>Materials</summary>
+<summary>Lightning/Burn Damage</summary>
+Need Text
 <br>
-This is how you dropdown
 </details>
 
-
-<details>
-<summary>Labeling Guidance</summary>
-<br>
-
-+ 
-+ 
-
-</details>

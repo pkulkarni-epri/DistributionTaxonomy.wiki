@@ -33,19 +33,19 @@ Pole is out-of-plumb, either in-line direction or transverse to the line.
 
 <details>
 <summary>Backfill Needed</summary>
-Need description.
+Needs Review: There is a visible gap between the pole-base and the surrounding soil or fill material.  This needs to be filled with soil and tamped.
 <br>
 </details>
 
 <details>
 <summary>Previously Reinforced</summary>
-Need description.
+Needs Review:  Examples include truss systems or additional reinforcing hardware. 
 <br>
 </details>
 
 <details>
 <summary>Pole in Pavement</summary>
-Identifying poles set in pavement.
+Identifying poles set in pavement due to their replacement difficulty.
 <br>
 </details>
 

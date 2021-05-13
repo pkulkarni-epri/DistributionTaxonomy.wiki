@@ -1,5 +1,4 @@
 ## Sub-categories
-* [Bypass](Bypass)
 * [Capacitor Switch](Capacitor-Switch)
 * [Disconnects](Disconnects)
 * [Fusible Cutout](Fusible-Cutout)

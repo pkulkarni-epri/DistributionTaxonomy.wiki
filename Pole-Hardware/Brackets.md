@@ -1,56 +1,56 @@
-
-Attributes/Materials/Fiberglass/.<br>
-Attributes/Materials/Steel/.<br>
-Attributes/Conditions/Loose/.<br>
-Attributes/Conditions/Bent/.<br>
-Attributes/Conditions/Broken/.<br>
-Attributes/Conditions/Twisted/.<br>
-Attributes/Types/Antenna Mount/.<br>
-Attributes/Types/Sensor Mount/.<br>
-Attributes/Types/Large Equipment Mount/.<br>
-Attributes/Types/Insulator Mount/.<br>
-
-
+# Terms, Definitions, Image Examples, and Labeling Guidance<br>
+## Conditions
 <details>
-<summary>Conditions</summary>
+<summary>Bent</summary>
+Need text
 <br>
-
-+ Add
-+ a
-+ Condition
-+ Here
-
+</details>
+<details>
+<summary>Broken</summary>
+Need text
+<br>
+</details>
+<details>
+<summary>Loose</summary>
+Need text
+<br>
+</details>
+<details>
+<summary>Twisted</summary>
+Need text
+<br>
 </details>
 
+## Materials
 <details>
-<summary>Types</summary>
+<summary>Fiberglass</summary>
+Need text
 <br>
-+ Add
-+ a
-+ Type
-+ Here
+</details>
+<details>
+<summary>Steel</summary>
+Need text
+<br>
 </details>
 
+## Type
 <details>
-<summary>Manufacturer</summary>
+<summary>Antenna Mount</summary>
+Need text
 <br>
-This is how you dropdown.
 </details>
-
-
-
 <details>
-<summary>Materials</summary>
+<summary>Sensor Mount</summary>
+Need text
 <br>
-This is how you dropdown
 </details>
-
-
 <details>
-<summary>Labeling Guidance</summary>
+<summary>Large Equipment Mount</summary>
+Such as transformer or other distribution automation equipment
 <br>
-
-+ 
-+ 
-
+</details>
+<details>
+<summary>Insulator Mount</summary>
+Need text
+<br>
 </details>

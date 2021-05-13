@@ -2,47 +2,16 @@
 Attributes/Conditions/Exposed/.<br>
 Attributes/Conditions/Defective/.<br>
 
-
+# Terms, Definitions, Image Examples, and Labeling Guidance<br>
+## Attributes: Conditions
 <details>
-<summary>Conditions</summary>
+<summary>Exposed</summary>
+Anchor is undermined or pulling.
 <br>
-
-+ Add
-+ a
-+ Condition
-+ Here
-
 </details>
 
 <details>
-<summary>Types</summary>
+<summary>Defective</summary>
+Need Text
 <br>
-+ Add
-+ a
-+ Type
-+ Here
-</details>
-
-<details>
-<summary>Manufacturer</summary>
-<br>
-This is how you dropdown.
-</details>
-
-
-
-<details>
-<summary>Materials</summary>
-<br>
-This is how you dropdown
-</details>
-
-
-<details>
-<summary>Labeling Guidance</summary>
-<br>
-
-+ 
-+ 
-
 </details>

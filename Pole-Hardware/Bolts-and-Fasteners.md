@@ -9,12 +9,12 @@ Missing hardware such as bolt, washer, nut, lock, etc
 <summary>Damaged</summary>
 Mechanical or chemical damage.
 <br>
-</details>>
+</details>
 <details>
 <summary>Loose</summary>
 Loosely secured.
 <br>
-</details>>
+</details>
 
 ## Type
 <details>

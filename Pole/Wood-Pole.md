@@ -33,7 +33,7 @@ Pole is out-of-plumb, either in-line direction or transverse to the line.
 
 <details>
 <summary>Backfill Needed</summary>
-Needs Review: There is a visible gap between the pole-base and the surrounding soil or fill material.  This needs to be filled with soil and tamped.
+Needs Review: There is a visible gap between the pole-base and the surrounding soil or fill material.  This is due to undermining and needs to be filled with soil and tamped.
 <br>
 </details>
 

@@ -1,9 +1,3 @@
-
-Attributes/Types/Alley arm/.<br>
-Attributes/Types/Tangent Arm/.<br>
-Attributes/Types/Dead-end Arm/.<br>
-Attributes/Types/Brace Cross Arm/.<br>
-
 # Terms, Definitions, Image Examples, and Labeling Guidance<br>
 
 ## Attributes: Conditions

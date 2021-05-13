@@ -1,5 +1,5 @@
 ## Sub-categories
-* [Capacitor Switch](Capacitor-Switch)
+* [Oil Switch](Oil-Switch)
 * [Disconnects](Disconnects)
 * [Fusible Cutout](Fusible-Cutout)
 * [Gang Switches](Gang-Switches)

@@ -1,6 +1,6 @@
 # Terms, Definitions, Image Examples, and Labeling Guidance<br>
 
-## Attributes: Conditions
+##Conditions
 <details>
 <summary>Mechanical Damage</summary>
 Splits, breaks, twists, bows, or other mechanical damaged due to static loading forces.
@@ -22,7 +22,7 @@ Need Text
 <br>
 </details>
 
-## Attributes: Materials
+##Materials
 <details>
 <summary>Wood</summary>
 Material Specific Conditions: Rot/Decay, Lightning/Burn Damage
@@ -39,7 +39,7 @@ Need Text
 <br>
 </details>
 
-## Attributes: Types
+##Types
 <details>
 <summary>Alley Arm</summary>
 Need Text

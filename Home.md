@@ -1,30 +1,34 @@
-## Welcome to the Distribution Taxonomy wiki!
+## Welcome to the Distribution Taxonomy wiki! 
 
 Following asset categories are included in the WiKi:
 
 * Arresters
+* Brackets
 * Cables
 * Capacitors
 * Conductors
+* Cutout
+* Conduit-Riser-Assembly
+* Crossarm-Assembly
+* Equipment-Crossarm
 * Enclosures
-* Crossarms
-* Crossarm-Brace
-* Encroachments
 * Faulted-Circuit-Indicators
 * Fuses
 * Grounds
-* Guys
+* Guy-Assembly
 * Insulators
 * Lighting
+* Neutral-Attachment
 * Pole
 * Pole-Hardware
 * Reclosers
-* Regulation-Devices-and-Controls
+* Regulators
 * Sensors
-* Spacers
+* Spacer-Cable-Assembly
 * Splices
-* Switches
+* Sectionalizing
 * Transformers
 * Vegetation
 * Wildlife-Protection
+* Wire-Shield
 * Miscellaneous

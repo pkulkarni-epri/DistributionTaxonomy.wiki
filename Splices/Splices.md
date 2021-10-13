@@ -1,13 +1,3 @@
-## Sub-categories
-
-Types/Automatic/./.<br>
-Types/Compression/./.<br>
-Types/Multiplex/./.<br>
-Types/Insulated 600V/./.<br>
-Types/Insulated Aerial Cable/./.<br>
-Conditions/Multiple Splices/Middle Span/.<br>
-Conditions/Multiple Splices/Over Street/.<br>
-Conditions/Rusted/./.<br>
 
 
 <details>

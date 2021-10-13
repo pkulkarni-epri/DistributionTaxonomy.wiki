@@ -1,7 +1,7 @@
 
 
 ## Sub-categories
-* [Arrester](Arrester)
+* [Arrester](SCA_Arrester)
 * [Bracket](Bracket)
 * [Crossarm](Crossarm)
 * [Ground Wire](Ground-Wire)

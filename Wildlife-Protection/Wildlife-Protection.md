@@ -54,3 +54,10 @@ This is how you dropdown
 
 
 ## Sub-categories
+
+Type/Equipment Protection/./.<br>
+Type/Lightning Arrester Protection/./.<br>
+Type/Wildlife Wire/Tubing/./.<br>
+Type/Bird Guard/./.<br>
+Condition/Missing/./.<br>
+Condition/Broken/./.<br>

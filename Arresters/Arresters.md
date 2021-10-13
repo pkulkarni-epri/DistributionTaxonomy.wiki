@@ -32,3 +32,15 @@ Need Text
 <br>
 </details>
 
+
+Conditions/Broken/./.<br>
+Conditions/Cracked/Chipped/./.<br>
+Conditions/Animal Guard Missing/./.<br>
+Conditions/Isolator Blown/./.<br>
+Conditions/Misaligned/./.<br>
+Conditions/Flashed/Burnt/./.<br>
+Conditions/Missing/./.<br>
+Type/Distribution/./.<br>
+Type/Riser Pole/./.<br>
+Material/Porcelain Housing/./.<br>
+Material/Polymer Housing/./.<br>

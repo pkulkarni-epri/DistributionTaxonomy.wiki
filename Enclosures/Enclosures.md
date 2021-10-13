@@ -56,3 +56,12 @@ This is how you dropdown
 
 
 ## Sub-categories
+
+Type/Switch/./.<br>
+Type/Capacitor/./.<br>
+Type/Recloser/./.<br>
+Type/SCADA /./.<br>
+Conditions/Loose from Pole/./.<br>
+Conditions/Missing Lock/./.<br>
+Conditions/Rusted/./.<br>
+Conditions/Graffiti/./.<br>

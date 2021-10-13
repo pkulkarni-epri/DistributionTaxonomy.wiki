@@ -11,3 +11,8 @@
 * [Spacer](Spacer)
 * [Spacers 600V](Spacers-600V)
 * [Ties](Ties)
+
+Type/Tangent Structure/./.<br>
+Type/Angle Structure/./.<br>
+Type/Deadend Structure/./.<br>
+Type/Transition to Open Wire Structure/./.<br>

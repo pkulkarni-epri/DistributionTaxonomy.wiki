@@ -60,3 +60,20 @@ Need Text
 Need Text
 <br>
 </details>
+Attributes/Types/Alley arm/.<br>
+Attributes/Types/Tangent Arm/.<br>
+Attributes/Types/Dead-end Arm/.<br>
+Attributes/Types/Brace Cross Arm/.<br>
+Attributes/Types/Davit Arm Steel/.<br>
+Attributes/Materials/Fiberglass/.<br>
+Attributes/Materials/Steel/.<br>
+Attributes/Materials/Wood/.<br>
+Attributes/Conditions/Rot/Decay/.<br>
+Attributes/Conditions/Burned/.<br>
+Attributes/Conditions/Split or Cracked/.<br>
+Attributes/Conditions/Broken/.<br>
+Attributes/Conditions/Twisted/.<br>
+Attributes/Conditions/Loose/.<br>
+Attributes/Conditions/Leaning/.<br>
+Attributes/Conditions/Hanging/.<br>
+Attributes/Conditions/Rusting/.<br>

@@ -52,3 +52,11 @@ This is how you dropdown
 + 
 
 </details>
+
+Attributes/Material/Steel/.<br>
+Attributes/Material/Fiberglass/.<br>
+Attributes/Location/Crossarm/.<br>
+Attributes/Location/Pole Top/.<br>
+Attributes/Location/Crossarm Angle/.<br>
+Attributes/Conditions/Broken/.<br>
+Attributes/Conditions/Leaning/.<br>

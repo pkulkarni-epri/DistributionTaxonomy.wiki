@@ -51,3 +51,14 @@ This is how you dropdown
 
 
 ## Sub-categories
+
+Types/Current Polymer Housing/./.<br>
+Types/Voltage  Polymer Housing/./.<br>
+Types/Current and Voltage  Polymer Housing/./.<br>
+Types/Current Porcelian Housing/./.<br>
+Types/Voltage Porcelian Housing/./.<br>
+Types/Current and Voltage Porcelian Housing/./.<br>
+Conditions/Porcelian Cracked/ Chipped/./.<br>
+Conditions/Polymer Tracking/ Burnt/./.<br>
+Conditions/Signal Cable Damaged/./.<br>
+Conditions/Line Conductor Clamp Loose/Damaged conductor /./.<br>

@@ -66,3 +66,11 @@ This is how you dropdown
 + 
 
 </details>
+
+Attributes/Type/Round Cross section/.<br>
+Attributes/Type/Multi-Sided Cross Section/.<br>
+Attributes/Conditions/Leaning/.<br>
+Attributes/Conditions/Damage / Cracked/.<br>
+Attributes/Conditions/Rebar Rust Visable/.<br>
+Attributes/Conditions/Tag/Number Issue/.<br>
+Attributes/Conditions/Pole in Pavement/.<br>

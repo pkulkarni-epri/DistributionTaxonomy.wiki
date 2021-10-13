@@ -57,3 +57,15 @@ This is how you dropdown
 
 ## Sub-categories
 * [Recloser Control Cabinet](Recloser-Control-Cabinet)
+
+Types/Electric Controlled/Vacuum/.<br>
+Types/Electric Controlled/Oil Filled/.<br>
+Types/Hydraulic/./.<br>
+Types/TripSaver/./.<br>
+Types/FuseSaver/./.<br>
+Configuration/Single Phase/./.<br>
+Configuration/Three Phase/./.<br>
+Manufacturer/././.<br>
+Conditions/Leaking Oil/./.<br>
+Conditions/Animal Guard Missing/./.<br>
+Conditions/Bushing Damaged/Burnt/./.<br>

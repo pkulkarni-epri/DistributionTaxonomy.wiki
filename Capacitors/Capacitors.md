@@ -53,3 +53,17 @@ Need text
 Need text
 <br>
 </details>
+
+Conditions/Uninsulated lead/./.<br>
+Conditions/Animal Guard Missing/./.<br>
+Conditions/Swollen/Bulged Unit/./.<br>
+Conditions/Corroded Rack/./.<br>
+Conditions/Rusted Tank/./.<br>
+Conditions/Leaking Unit/./.<br>
+Conditions/Bushing Damage/./.<br>
+Conditions/Blown Fuse/./.<br>
+Conditions/Power Source Transformer Rusted/Damaged/./.<br>
+Conditions/Power Source Secondary Cables Damaged/./.<br>
+Type/Fixed Bank/./.<br>
+Type/Single Unit/./.<br>
+Type/Switched Bank/./.<br>

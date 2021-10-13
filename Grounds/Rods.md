@@ -47,3 +47,6 @@ This is how you dropdown
 + 
 
 </details>
+
+Attributes/Condition/Broken/.<br>
+Attributes/Condition/Missing/.<br>

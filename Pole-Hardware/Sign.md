@@ -49,3 +49,6 @@ This is how you dropdown
 + 
 
 </details>
+
+Attributes/Conditions/Missing/.<br>
+Attributes/Conditions/Faded/.<br>

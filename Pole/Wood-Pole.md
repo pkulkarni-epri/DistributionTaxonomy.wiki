@@ -57,3 +57,18 @@ The pole tag, plate, or ID is missing or unreadable.
 
 
 
+
+Attributes/Conditions/Previously Reinforced/.<br>
+Attributes/Conditions/Leaning/In-line<br>
+Attributes/Conditions/Leaning/Transverse<br>
+Attributes/Conditions/Backfill Needed/.<br>
+Attributes/Conditions/Insect Damage/Activity/.<br>
+Attributes/Conditions/Lightning/Burn Damage/.<br>
+Attributes/Conditions/Rot/Decay/Ground Line Decay<br>
+Attributes/Conditions/Rot/Decay/Pole Top Rot<br>
+Attributes/Conditions/Pole in Pavement/.<br>
+Attributes/Conditions/Tag/Number Issue/.<br>
+Attributes/Conditions/Splitting/.<br>
+Attributes/Conditions/Cracks/.<br>
+Attributes/Conditions/Breaks/.<br>
+Attributes/Conditions/Holes/.<br>

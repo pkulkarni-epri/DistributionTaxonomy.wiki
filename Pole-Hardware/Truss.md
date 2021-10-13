@@ -46,3 +46,6 @@ This is how you dropdown
 + 
 
 </details>
+
+Attributes/Conditions/Needs Cover Cap/.<br>
+Attributes/Conditions/Needs Painting/.<br>

@@ -47,3 +47,7 @@ This is how you dropdown
 + 
 
 </details>
+
+Attributes/Types/Bolted/.<br>
+Attributes/Types/Wedge/.<br>
+Attributes/Types/Compression/.<br>

@@ -46,3 +46,6 @@ This is how you dropdown
 + 
 
 </details>
+
+Attributes/Condition/Loose/.<br>
+Attributes/Condition/Missing/.<br>

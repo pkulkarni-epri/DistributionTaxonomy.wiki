@@ -58,3 +58,13 @@ This is how you dropdown
 
 ## Sub-categories
 * [Holder Fuse](Holder-Fuse)
+
+Type/Cutout - Link Type/./.<br>
+Type/Current Limiting/./.<br>
+Type/Cutout - Fault Tamer/./.<br>
+Type/Power Fuses/./.<br>
+Type/QA/QR Fuses/./.<br>
+Condition/Open/./.<br>
+Condition/Missing/./.<br>
+Condition/Fuse Tube/Housing Arc Damage/./.<br>
+Condition/Ground Erosion/./.<br>

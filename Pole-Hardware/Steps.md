@@ -46,3 +46,6 @@ This is how you dropdown
 + 
 
 </details>
+
+Attributes/Conditions/Bent/.<br>
+Attributes/Conditions/Located lower than 8 feet/.<br>

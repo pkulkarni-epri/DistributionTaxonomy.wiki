@@ -51,3 +51,11 @@ This is how you dropdown
 + 
 
 </details>
+
+Attributes/Types/Automatic/.<br>
+Attributes/Types/Bolted/.<br>
+Attributes/Types/Compression/.<br>
+Attributes/Types/Multiplex/Low Voltage/.<br>
+Attributes/Conditions/Multiple Splices/Middle Span<br>
+Attributes/Conditions/Multiple Splices/Over Street<br>
+Attributes/Conditions/Rusted/.<br>

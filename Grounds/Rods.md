@@ -1,7 +1,6 @@
 
 Attributes/Condition/Broken/.<br>
 Attributes/Condition/Missing/.<br>
-Attributes/Condition/Leaning/.<br>
 
 
 <details>
@@ -48,5 +47,3 @@ This is how you dropdown
 
 </details>
 
-Attributes/Condition/Broken/.<br>
-Attributes/Condition/Missing/.<br>

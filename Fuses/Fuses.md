@@ -1,14 +1,15 @@
 ## Sub-categories
+* [Holder Fuse](Holder-Fuse)
 
-Type/Solid/./.<br>
+Type/Cutout - Link Type/./.<br>
 Type/Current Limiting/./.<br>
-Type/Cutout Mountable/./.<br>
+Type/Cutout - Fault Tamer/./.<br>
 Type/Power Fuses/./.<br>
 Type/QA/QR Fuses/./.<br>
 Condition/Open/./.<br>
-Condition/Closed/./.<br>
 Condition/Missing/./.<br>
-Condition/Other/./.<br>
+Condition/Fuse Tube/Housing Arc Damage/./.<br>
+Condition/Ground Erosion/./.<br>
 
 
 <details>
@@ -54,17 +55,3 @@ This is how you dropdown
 + 
 
 </details>
-
-
-## Sub-categories
-* [Holder Fuse](Holder-Fuse)
-
-Type/Cutout - Link Type/./.<br>
-Type/Current Limiting/./.<br>
-Type/Cutout - Fault Tamer/./.<br>
-Type/Power Fuses/./.<br>
-Type/QA/QR Fuses/./.<br>
-Condition/Open/./.<br>
-Condition/Missing/./.<br>
-Condition/Fuse Tube/Housing Arc Damage/./.<br>
-Condition/Ground Erosion/./.<br>

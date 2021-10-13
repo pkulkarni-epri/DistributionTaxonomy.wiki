@@ -1,3 +1,5 @@
+## Sub-categories
+
 <details>
 <summary>Conditions</summary>
 <br>
@@ -43,7 +45,6 @@ This is how you dropdown
 </details>
 
 
-## Sub-categories
 
 Types/Guy Strain/./.<br>
 Types/Pin Tie Top/./.<br>

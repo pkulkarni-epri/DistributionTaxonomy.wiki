@@ -10,7 +10,6 @@
 * [Open Wire Racks](Open-Wire-Racks)
 * [Pins](Pins)
 * [Platform](Platform)
-* [Riser](Riser)
 * [Sectionalizer](Sectionalizer)
 * [Sign](Sign)
 * [Spacer](Spacer)

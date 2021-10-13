@@ -1,4 +1,7 @@
 
+## Sub-categories
+
+
 <details>
 <summary>Conditions</summary>
 <br>
@@ -44,7 +47,6 @@ This is how you dropdown
 </details>
 
 
-## Sub-categories
 
 Types/Current Polymer Housing/./.<br>
 Types/Voltage  Polymer Housing/./.<br>

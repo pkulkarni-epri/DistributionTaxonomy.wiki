@@ -1,14 +1,6 @@
+
 ## Sub-categories
-
-Types/Electric Controlled/./.<br>
-Types/Hyrdaulic/./.<br>
-Types/TripSaver/./.<br>
-Types/FuseSaver/./.<br>
-Configuration/Single Phase/./.<br>
-Configuration/Three Phase/./.<br>
-Conditions/Leaking/./.<br>
-Conditions/Damaged / Loose/./.<br>
-
+* [Recloser Control Cabinet](Recloser-Control-Cabinet)
 
 <details>
 <summary>Conditions</summary>
@@ -54,9 +46,6 @@ This is how you dropdown
 
 </details>
 
-
-## Sub-categories
-* [Recloser Control Cabinet](Recloser-Control-Cabinet)
 
 Types/Electric Controlled/Vacuum/.<br>
 Types/Electric Controlled/Oil Filled/.<br>

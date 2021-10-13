@@ -47,7 +47,7 @@ This is how you dropdown
 
 
 ## Sub-categories
-* [Conditions](Conditions)
+
 
 Location/In Fall Zone or Danger Tree/./.<br>
 Location/Present in Primary/./.<br>

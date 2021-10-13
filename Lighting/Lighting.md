@@ -1,8 +1,5 @@
-## Sub-categories
-* [Assembly](Assembly)
-
-
-
+Type/Roadway/Street/./.<br>
+Type/Area/./.<br>
 
 ## Sub-categories
 * [Assembly](Assembly)
@@ -10,5 +7,4 @@
 * [Light Fixture](Light-Fixture)
 * [Light Pole](Light-Pole)
 
-Type/Roadway/Street/./.<br>
-Type/Area/./.<br>
+

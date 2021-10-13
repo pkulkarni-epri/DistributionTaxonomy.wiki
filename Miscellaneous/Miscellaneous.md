@@ -1,5 +1,3 @@
-## Sub-categories
-
 
 <details>
 <summary>Conditions</summary>

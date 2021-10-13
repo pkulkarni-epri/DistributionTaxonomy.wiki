@@ -1,8 +1,10 @@
 ## Sub-categories
 
-Condition/??/./.<br>
-Types/??/./.<br>
 
+Condition/Housing Damaged/./.<br>
+Condition/Conductor Clamp Loose/Broken/./.<br>
+Types/Manual Reset / Simaphore Indication/./.<br>
+Types/Automatic Reset / LED Indication/./.<br>
 
 <details>
 <summary>Conditions</summary>
@@ -49,9 +51,4 @@ This is how you dropdown
 </details>
 
 
-## Sub-categories
 
-Condition/Housing Damaged/./.<br>
-Condition/Conductor Clamp Loose/Broken/./.<br>
-Types/Manual Reset / Simaphore Indication/./.<br>
-Types/Automatic Reset / LED Indication/./.<br>

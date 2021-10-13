@@ -1,7 +1,7 @@
 
 
 ## Sub-categories
-* [Cutout](Cutout)
+* [Sectionalizing_Cutout](Sectionalizing_Cutout)
 * [Disconnects](Disconnects)
 * [Gang Operated Switches](Gang-Operated-Switches)
 * [Insulator Floating Deadend](Insulator-Floating-Deadend)

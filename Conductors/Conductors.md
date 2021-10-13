@@ -13,13 +13,13 @@ Material/Cooper/./.<br>
 Material/Other/./.<br>
 Conditions/Birdcaging/./.<br>
 Conditions/Clearance Issue/./.<br>
-Conditions/Fraying / Broken Strands/./.<br>
+Conditions/Rusting-ACSR Core/./.<br>
+Conditions/Fraying-Strand damange/./.<br>
 Conditions/Arcing Damage/./.<br>
 Conditions/Multiple Splices/Middle Span/.<br>
 Conditions/Multiple Splices/Over Street/.<br>
 Conditions/Encroachment/./.<br>
-Conditions/Jumper Damage/./.<br>
-Conditions/Excessive Sag/./.<br>
+
 
 
 <details>

@@ -1,8 +1,4 @@
 
-Attributes/Condition/Loose/.<br>
-Attributes/Condition/Missing/.<br>
-
-
 <details>
 <summary>Conditions</summary>
 <br>

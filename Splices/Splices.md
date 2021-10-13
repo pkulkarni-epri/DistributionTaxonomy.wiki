@@ -10,7 +10,6 @@ Conditions/Multiple Splices/Over Street/.<br>
 Conditions/Rusted/./.<br>
 
 
-
 <details>
 <summary>Conditions</summary>
 <br>

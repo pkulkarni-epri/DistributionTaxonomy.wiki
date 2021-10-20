@@ -1,5 +1,5 @@
 # Terms, Definitions, Image Examples, and Labeling Guidance<br>
-Lightning arrestors are likely installed on poles with distribution transformers, underground riser poles, and on equipment such as regulators, reclosers, and sectionalizers.
+Lightning arrestors are likely installed on poles with distribution transformers, underground riser poles, and on equipment such as regulators, reclosers, and sectionalizers.  Arresters are connected between primary and ground.  Arresters protect the distribution system during over-voltage events.
 ## Conditions
 <details>
 <summary>Broken</summary>

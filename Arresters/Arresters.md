@@ -33,7 +33,7 @@ Need Text
 </details>
 
 
-https://publicstorageaccnt.blob.core.windows.net/gitlab/1%20(1).JPG
+![](https://publicstorageaccnt.blob.core.windows.net/gitlab/1%20(1).JPG)
 
 Conditions/Broken/./.<br>
 Conditions/Cracked/Chipped/./.<br>

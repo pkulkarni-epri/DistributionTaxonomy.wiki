@@ -8,7 +8,8 @@ Need Text
 </details>
 <details>
 <summary>Cracked</summary>
-Need Text
+Surface cracking is common for polymer arresters.
+Full cracking is common for porcelain arresters.
 <br>
 </details>
 <details>

@@ -4,9 +4,7 @@
 <summary>Rot or Decay</summary>
 Ground line decay is the decay of outer material generally in the vicinity of the ground-line.  This is caused by fungal growth in untreated wood or wood whose preservative treatment protection has weakened due to leaching.  Top Rot is internal or external decay of the top of a wood pole.  Typically, starts at the top surface and progresses down the pole.
 <br>
-![Pole Rot](https://publicstorageaccnt.blob.core.windows.net/web-photos/PoleRotExample.JPG)
 <img src="https://publicstorageaccnt.blob.core.windows.net/web-photos/PoleRotExample.JPG" alt="Image Description" width="600">
-
 </details>
 
 <details>

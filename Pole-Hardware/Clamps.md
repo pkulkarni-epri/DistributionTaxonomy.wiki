@@ -1,3 +1,17 @@
+## Conditions
+
+<details>
+<summary>Dissimilar Metals</summary>
+Need Text
+<br>
+</details>
+
+<details>
+<summary>Mis-fitted Clamps</summary>
+Need Text
+<br>
+</details>
+
 
 <details>
 <summary>Conditions</summary>

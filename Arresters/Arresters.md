@@ -37,6 +37,24 @@ Need Text
 Need Text
 <br>
 
+<details>
+<summary>Dry Rot</summary>
+<br>
+Need text
+</details>
+
+<details>
+<summary>Melted</summary>
+<br>
+Need text
+</details>
+
+<details>
+<summary>Flash-Over</summary>
+<br>
+Need text
+</details>
+
 ![](https://publicstorageaccnt.blob.core.windows.net/gitlab/1%20(1).JPG)
 
 Conditions/Broken/./.<br>

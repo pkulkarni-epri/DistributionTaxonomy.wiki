@@ -1,3 +1,34 @@
+## Conditions
+<details>
+<summary>Decayed</summary>
+Need text
+<br>
+</details>
+
+<details>
+<summary>Split</summary>
+Minor<br>
+Major
+<br>
+</details>
+
+<details>
+<summary>Leaning/Bent</summary>
+Need Text
+<br>
+</details>
+
+<details>
+<summary>Broken</summary>
+Need Text
+<br>
+</details>
+
+<details>
+<summary>Burns/Tracking</summary>
+Need Text
+<br>
+</details>
 
 Attributes/Conditions/Decayed/.<br>
 Attributes/Conditions/Split/Minor<br>

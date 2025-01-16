@@ -11,7 +11,23 @@ Need text
 Need text
 </details>
 
+<details>
+<summary>Fire Risk</summary>
+<br>
+Need text
+</details>
 
+<details>
+<summary>Overloading</summary>
+<br>
+Need text
+</details>
+
+<details>
+<summary>Loss of Neutral</summary>
+<br>
+Need text
+</details>
 
 
 ## Types

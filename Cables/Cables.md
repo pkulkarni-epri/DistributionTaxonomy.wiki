@@ -11,6 +11,12 @@ Need text
 <br>
 </details>
 
+<details>
+<summary>Splices</summary>
+Need text
+<br>
+</details>
+
 
 ## Sub-categories
 * [600 Volt Cables](600-Volt-Cables)

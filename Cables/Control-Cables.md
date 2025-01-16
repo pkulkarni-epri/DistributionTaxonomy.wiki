@@ -1,5 +1,27 @@
 ## Conditions
+<details>
+<summary>Water Intrusion</summary>
+Need text
+<br>
+</details>
 
+<details>
+<summary>Missing U-Guard</summary>
+Need text
+<br>
+</details>
+
+<details>
+<summary>Conduit</summary>
+Need text
+<br>
+</details>
+
+<details>
+<summary>Animal Contact</summary>
+Need text
+<br>
+</details>
 
 Attributes/Type/Switch/.<br>
 Attributes/Type/Capacitor/.<br>

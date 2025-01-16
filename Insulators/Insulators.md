@@ -1,3 +1,11 @@
+## Conditions
+<details>
+<summary>Contaminated or Dirty</summary>
+Need Text
+<br>
+</details>
+
+
 ## Sub-categories
 
 Types/Guy Strain/./.<br>

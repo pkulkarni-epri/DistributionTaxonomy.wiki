@@ -36,6 +36,7 @@ Need Text
 <summary>Broken</summary>
 Need Text
 <br>
+</details>
 
 <details>
 <summary>Dry Rot</summary>
